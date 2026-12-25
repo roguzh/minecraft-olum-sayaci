@@ -54,6 +54,10 @@ Sayılar ve ayarlar exe'nin yanındaki `veri.json` dosyasında durur.
 
 Windows'ta `kaynak\derle.bat` dosyasını çalıştır. Windows ile gelen derleyiciyi kullanır, başka bir şey kurmak gerekmez.
 
+## Lisans
+
+[MIT](LICENSE)
+
 ---
 
 Resmi bir Minecraft ürünü değildir; Mojang ya da Microsoft ile bağlantısı yoktur.
