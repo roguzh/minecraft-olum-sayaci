@@ -11,13 +11,14 @@ using System.Threading;
 using System.Web.Script.Serialization;
 
 [assembly: AssemblyTitle("Minecraft Ölüm Sayacı")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
 
 // veri.json olarak saklanan her şey.
 public class LogKonumu { public string bas = ""; public long konum; }
 public class Veri
 {
     public int port = 5252;
+    public string dil = "tr";                            // "tr" ya da "en"
     public string baslik = "ÖLÜMLER";
     public bool toplam = true;
     public int enFazla = 10;
@@ -36,6 +37,14 @@ public class Veri
 public class Satir { public string ad, gorunen, renk; public int sayi; }
 public class Durum { public int surum; public List<Satir> liste; public List<Olay> olaylar; }
 public class Olay { public int id; public string ad; public string mesaj; public string saat; }
+
+// Uygulama metinleri iki dilde yan yana yazılır: Dil.T("Türkçe", "English").
+public static class Dil
+{
+    public static volatile bool Ingilizce;
+    public static string T(string tr, string en) { return Ingilizce ? en : tr; }
+    public static string Baslik { get { return T("ÖLÜMLER", "DEATHS"); } }
+}
 
 // Ölüm mesajlarını tanır. Kalıplar oyunun dil dosyalarındaki "death.*" satırlarıdır.
 public class Kaliplar
@@ -167,6 +176,7 @@ public class Sayac
         if (File.Exists(Dosya))
             try { v = js.Deserialize<Veri>(File.ReadAllText(Dosya)) ?? new Veri(); }
             catch (Exception) { File.Copy(Dosya, Dosya + ".bozuk", true); }
+        Dil.Ingilizce = v.dil == "en";
         if (v.oyuncular.Count > 0)
         {
             File.Copy(Dosya, Dosya + ".yedek", true);
@@ -310,6 +320,15 @@ public class Sayac
         }
     }
     public void Gorunum(Action<Veri> a) { lock (kilit) { a(v); kirli = true; surum++; } }
+    public void DilSec(bool ingilizce)
+    {
+        Degistir(x =>
+        {
+            bool hazirBaslik = x.baslik == Dil.Baslik; // elle yazılmış başlığa dokunma
+            Dil.Ingilizce = ingilizce; x.dil = ingilizce ? "en" : "tr";
+            if (hazirBaslik) x.baslik = Dil.Baslik;
+        });
+    }
     public void Sifirla() { Degistir(x => { foreach (string ad in x.olumler.Keys.ToList()) x.olumler[ad] = 0; olaylar.Clear(); }); }
     public void LogSec(string yol) { Degistir(x => { x.log = yol; sonLog = ""; sonTarama = DateTime.MinValue; ilkTarama = true; }); }
     public void Dene()
@@ -318,7 +337,7 @@ public class Sayac
         {
             Satir ilk = Liste().FirstOrDefault();
             string kim = ilk != null ? ilk.ad : "Steve";
-            OlayEkle(kim, kim + " was blown up by Creeper", "deneme");
+            OlayEkle(kim, kim + " was blown up by Creeper", Dil.T("deneme", "test"));
         }
     }
 

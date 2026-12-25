@@ -9,6 +9,7 @@ Minecraft oynarken kimin kaç kere öldüğünü sayar ve yayında gösterir. OB
 - **Otomatik sayar:** Biri ölünce sayı kendiliğinden artar, yayın sırasında bir şeye dokunman gerekmez.
 - **Birkaç dakikada hazır:** Tek bir küçük `.exe` dosyasıdır. İndir, aç, adresi OBS'e yapıştır.
 - **Kişiselleştirilebilir:** Oyunculara görünen ad ve renk ver; yazı tipini, başlığı ve arka plan opaklığını değiştir.
+- **Türkçe ve İngilizce:** Uygulamanın dili pencerenin sağ altından değişir.
 - **Sunucuya bir şey kurulmaz:** Mod ya da plugin gerekmez. Realms, kiralık sunucu, LAN ve tek kişilik dünyada aynı şekilde kullanılır.
 
 ## Kurulum (birkaç dakika)
