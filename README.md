@@ -2,13 +2,16 @@
 
 Minecraft oynarken kimin kaç kere öldüğünü sayar ve yayında gösterir. OBS ve Streamlabs Desktop ile kullanılır.
 
+**Ölümleri elle saymakla uğraşmazsın, kurulumu da sadece birkaç dakika sürer.**
+
 ![Yayındaki görünüm](docs/yayin.png)
 
-- Kurulum istemez, tek bir küçük `.exe` dosyasıdır.
-- Sunucuya mod ya da plugin kurmak gerekmez. Realms, kiralık sunucu, LAN ve tek kişilik dünyada aynı şekilde kullanılır.
-- Oyunculara görünen ad ve renk verebilir, yazı tipini ve arka planı değiştirebilirsin.
+- **Otomatik sayar:** Biri ölünce sayı kendiliğinden artar, yayın sırasında bir şeye dokunman gerekmez.
+- **Birkaç dakikada hazır:** Tek bir küçük `.exe` dosyasıdır. İndir, aç, adresi OBS'e yapıştır.
+- **Kişiselleştirilebilir:** Oyunculara görünen ad ve renk ver; yazı tipini, başlığı ve arka plan opaklığını değiştir.
+- **Sunucuya bir şey kurulmaz:** Mod ya da plugin gerekmez. Realms, kiralık sunucu, LAN ve tek kişilik dünyada aynı şekilde kullanılır.
 
-## Kurulum
+## Kurulum (birkaç dakika)
 
 1. [Son sürümden](../../releases/latest) `OlumSayaci.zip` dosyasını indir ve bir klasöre çıkar.
 2. `OlumSayaci.exe` dosyasını aç. Windows uyarı verirse **Ek bilgi > Yine de çalıştır** de (dosya imzasız olduğu için çıkar).
