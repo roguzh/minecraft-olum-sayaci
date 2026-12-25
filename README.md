@@ -1,64 +1,67 @@
-# Minecraft Ölüm Sayacı
+# Minecraft Death Counter
 
-Minecraft oynarken kimin kaç kere öldüğünü sayar ve yayında gösterir. OBS ve Streamlabs Desktop ile kullanılır.
+**English** | [Türkçe](README.tr.md)
 
-**Ölümleri elle saymakla uğraşmazsın, kurulumu da sadece birkaç dakika sürer.**
+Counts how many times each player dies in Minecraft and shows it on your stream. Works with OBS and Streamlabs Desktop.
 
-![Yayındaki görünüm](docs/yayin.png)
+**No counting by hand, and setup takes only a few minutes.**
 
-- **Otomatik sayar:** Biri ölünce sayı kendiliğinden artar, yayın sırasında bir şeye dokunman gerekmez.
-- **Birkaç dakikada hazır:** Tek bir küçük `.exe` dosyasıdır. İndir, aç, adresi OBS'e yapıştır.
-- **Kişiselleştirilebilir:** Oyunculara görünen ad ve renk ver; yazı tipini, başlığı ve arka plan opaklığını değiştir.
-- **Türkçe ve İngilizce:** Uygulamanın dili pencerenin sağ altından değişir.
-- **Sunucuya bir şey kurulmaz:** Mod ya da plugin gerekmez. Realms, kiralık sunucu, LAN ve tek kişilik dünyada aynı şekilde kullanılır.
+![The counter on stream](docs/overlay.png)
 
-## Kurulum (birkaç dakika)
+- **Counts automatically:** When someone dies, the number goes up by itself. You don't touch anything during the stream.
+- **Ready in a few minutes:** It is one small `.exe`. Download it, open it, paste the address into OBS.
+- **Customizable:** Give players a display name and a color; change the font, title and background opacity.
+- **Nothing to install on the server:** No mods or plugins. It is used the same way on Realms, rented servers, LAN and single player.
+- **English and Turkish:** The app starts in Turkish. Switch to English with the box at the bottom right of the window.
 
-1. [Son sürümden](../../releases/latest) `OlumSayaci.zip` dosyasını indir ve bir klasöre çıkar.
-2. `OlumSayaci.exe` dosyasını aç. Windows uyarı verirse **Ek bilgi > Yine de çalıştır** de (dosya imzasız olduğu için çıkar).
-3. OBS ya da Streamlabs'te yeni bir **Tarayıcı** (Browser Source) kaynağı ekle:
+## Setup (a few minutes)
+
+1. Download `OlumSayaci.zip` from the [latest release](../../releases/latest) and extract it to a folder. (*Ölüm sayacı* is Turkish for *death counter*.)
+2. Open `OlumSayaci.exe`. If Windows shows a warning, choose **More info > Run anyway**. It appears because the file is not signed.
+3. Pick **English** at the bottom right of the window.
+4. Add a new **Browser** source in OBS or Streamlabs:
    - URL: `http://localhost:5252/`
-   - Genişlik: `420`, yükseklik: `500`
-4. Ayarlardaki **Görünüm** sekmesinde **Ölüm efektini dene** düğmesine bas. Yayında tepki görüyorsan hazırsın.
+   - Width: `420`, height: `500`
+5. In the **Appearance** tab, click **Test death effect**. If the counter reacts on stream, you are ready.
 
-Pencereyi kapatınca sayaç, saatin yanındaki gizli simgelerde (**^**) çalışmaya devam eder. Ayarlar için kurukafa simgesine tıkla, kapatmak için sağ tıkla.
+When you close the window, the counter keeps running in the hidden icons (**^**) next to the clock. Click the skull icon for settings, right-click it to quit.
 
-## Ayarlar
+## Settings
 
-| Oyuncular | Görünüm |
+| Players | Appearance |
 |---|---|
-| ![Oyuncular sekmesi](docs/oyuncular.png) | ![Görünüm sekmesi](docs/gorunum.png) |
+| ![Players tab](docs/players.png) | ![Appearance tab](docs/appearance.png) |
 
-## Nasıl çalışır?
+## How does it work?
 
-Biri ölünce Minecraft bunu sohbete yazar, sohbet de yayıncının bilgisayarındaki `latest.log` dosyasına kaydedilir. Sayaç bu dosyayı okur. İnternete hiçbir şey göndermez.
+When someone dies, Minecraft writes it in the chat, and the chat is saved to the `latest.log` file on the streamer's computer. The counter reads that file. It sends nothing to the internet.
 
-Bu yüzden:
+So:
 
-- Sayaç, yayıncının Minecraft'ı ile **aynı bilgisayarda** çalışmalı.
-- Yayıncı oyunda değilken olan ölümler sayılmaz, ayarlardan elle eklenir.
-- Yalnızca **Java Edition** desteklenir, Bedrock desteklenmez.
-- Oyun dili **Türkçe ya da İngilizce** olmalı.
-- Ölüm mesajlarını kapatan ya da değiştiren sunucularda sayamaz.
+- The counter must run on the **same computer** as the streamer's Minecraft.
+- Deaths that happen while the streamer is not in the game are not counted. You can add them by hand in the settings.
+- Only **Java Edition** is supported, not Bedrock.
+- The game language must be **English or Turkish**.
+- It cannot count on servers that hide or change death messages.
 
-## Sorun mu var?
+## Something wrong?
 
-| Sorun | Çözüm |
+| Problem | Fix |
 |---|---|
-| Sayı artmıyor | **Bağlantı** sekmesinde doğru logun okunduğuna bak, gerekirse **Dosya seç** ile oyun klasöründeki `logs\latest.log` dosyasını göster. |
-| Yayında görünmüyor | Sayacın açık olduğunu kontrol et, sonra tarayıcı kaynağını yenile. |
-| Evcil hayvanlar da sayılıyor | **Yalnızca bu listedeki oyuncuları say** kutusunu işaretle. |
+| The number does not go up | In the **Connection** tab, check that the right log is being read. If not, use **Choose file** to pick `logs\latest.log` in your game folder. |
+| Nothing shows on stream | Check that the counter is open, then refresh the browser source. |
+| Pets are counted too | Tick **Only count players in this list**. |
 
-Sayılar ve ayarlar exe'nin yanındaki `veri.json` dosyasında durur.
+Counts and settings are kept in `veri.json` next to the exe.
 
-## Kaynaktan derleme
+## Building from source
 
-Windows'ta `kaynak\derle.bat` dosyasını çalıştır. Windows ile gelen derleyiciyi kullanır, başka bir şey kurmak gerekmez.
+Run `kaynak\derle.bat` on Windows. It uses the compiler that comes with Windows, so there is nothing else to install.
 
-## Lisans
+## License
 
 [MIT](LICENSE)
 
 ---
 
-Resmi bir Minecraft ürünü değildir; Mojang ya da Microsoft ile bağlantısı yoktur.
+Not an official Minecraft product. Not associated with Mojang or Microsoft.
