@@ -1,0 +1,53 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Ölüm Sayacı</title>
+<style>
+/* OBS'teki "Özel CSS" kutusundan bu değişkenler değiştirilebilir. */
+:root{--arka:rgba(16,16,20,var(--opaklik,.78));--yazi:#fff;--vurgu:#ff5555;--boyut:26px}
+*{box-sizing:border-box;margin:0}
+body{background:transparent;color:var(--yazi);font:600 var(--boyut)/1.25 var(--font,Bahnschrift),"Segoe UI",sans-serif;font-synthesis:none;padding:8px;overflow:hidden}
+#kutu{width:max-content;min-width:min(11em,100%);max-width:100%;background:var(--arka);padding:.55em .7em;border-radius:8px}
+#baslik{display:flex;justify-content:space-between;gap:1em;color:var(--vurgu);font-weight:700}
+#baslik+#liste:not(:empty){padding-top:.3em}
+.satir{display:flex;justify-content:space-between;gap:1.2em;padding:.12em .3em;margin:0 -.3em;border-radius:4px}
+.satir span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sayi{font-variant-numeric:tabular-nums}
+.vur{animation:vur 2.5s ease-out}
+@keyframes vur{0%,25%{background:var(--vurgu)}100%{background:transparent}}
+#mesaj{max-width:100%;width:max-content;margin-top:.4em;background:var(--arka);padding:.4em .7em;border-radius:8px;font-size:.72em;opacity:0;transition:opacity .3s}
+#mesaj.acik{opacity:1}
+</style>
+<div id="kutu"><div id="baslik"><span></span><span class="sayi"></span></div><div id="liste"></div></div><div id="mesaj"></div>
+<script>
+const $=q=>document.querySelector(q);let son=null,oturum,zaman,eski="";
+async function tur(){
+  try{
+    const metin=await (await fetch("/api")).text();
+    if(metin!==eski){eski=metin;ciz(JSON.parse(metin))}
+  }catch(e){}
+  setTimeout(tur,700);
+}
+function ciz(d){
+  const sonId=d.olaylar.length?d.olaylar[d.olaylar.length-1].id:0;
+  // Sayac yeniden acildiysa (belki yeni surumle) sayfa da yenilenir.
+  if(oturum&&oturum!==d.oturum){location.reload();return}
+  if(!oturum){oturum=d.oturum;son=sonId}
+  const yeni=d.olaylar.filter(o=>o.id>son);son=Math.max(son,sonId);
+  const kok=document.documentElement.style;
+  kok.setProperty("--opaklik",d.opaklik/100);kok.setProperty("--font",JSON.stringify(d.font));
+  const b=$("#baslik").children;b[0].textContent=d.baslik;
+  b[1].textContent=d.toplam?d.liste.reduce((t,x)=>t+x.sayi,0):"";
+  $("#baslik").style.display=d.baslik||d.toplam?"":"none";
+  const gorunenler=d.listeGoster?d.liste.slice(0,d.enFazla):[];
+  $("#kutu").style.display=d.baslik||d.toplam||gorunenler.length?"":"none";
+  $("#liste").replaceChildren(...gorunenler.map(x=>{
+    const s=document.createElement("div"),a=document.createElement("span"),n=document.createElement("span");
+    s.className="satir"+(yeni.some(o=>o.ad===x.ad)?" vur":"");a.textContent=x.gorunen||x.ad;s.style.color=x.renk;n.textContent=x.sayi;n.className="sayi";
+    s.append(a,n);return s}));
+  if(!d.nedenGoster)$("#mesaj").className="";
+  else if(yeni.length){
+    // Mesajdaki oyuncu adları da görünen adla değişir.
+    const m=$("#mesaj");m.textContent=yeni[yeni.length-1].mesaj.replace(/[A-Za-z0-9_]+/g,k=>Object.hasOwn(d.isimler,k)?d.isimler[k]:k);m.className="acik";
+    clearTimeout(zaman);zaman=setTimeout(()=>m.className="",5000);
+  }
+}
+tur();
+</script></html>

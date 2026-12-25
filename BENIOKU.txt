@@ -1,0 +1,22 @@
+﻿MINECRAFT ÖLÜM SAYACI
+
+1. Zip'i bir klasöre çıkar, OlumSayaci.exe'yi aç. Pencereyi kapatınca saatin
+   yanındaki gizli simgelerde (^) çalışmaya devam eder. Kapatmak için
+   kurukafa simgesine sağ tıkla > Sayacı kapat.
+   Windows "bilgisayarınızı korudu" derse: Ek bilgi > Yine de çalıştır (exe imzasız).
+2. OBS / Streamlabs: Kaynaklar > + > Tarayıcı
+   URL: http://localhost:5252/    Genişlik: 420    Yükseklik: 500
+3. Simgeye tıkla, Oyuncular sekmesinden oyuncuları ekle.
+   Görünüm sekmesindeki "Ölüm efektini dene" ile OBS'te göründüğünü kontrol et.
+
+BİLMEN GEREKENLER
+- Yayın yapan kişinin Minecraft'ı ile aynı bilgisayarda çalışmalı.
+- Ölümleri yayıncının sohbetindeki ölüm mesajlarından sayar. Yayıncı sunucuda
+  değilken olan ölümler sayılmaz; ayarlardan + ile eklenir.
+- Oyun dili Türkçe ya da İngilizce olmalı.
+- Sunucuda ölüm mesajları açık olmalı (varsayılan açık).
+- Sayılar exe'nin yanındaki veri.json dosyasında durur, kapatınca silinmez.
+
+GÖRÜNÜM: Renk, yazı tipi, görünen ad ve opaklık ayar penceresinden değişir.
+Yazı boyutu gibi ek ayarlar için OBS tarayıcı kaynağının "Özel CSS" kutusuna örnek:
+  :root{--boyut:32px;--vurgu:#55ff55;--arka:transparent}

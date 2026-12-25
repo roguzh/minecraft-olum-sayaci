@@ -1,0 +1,194 @@
+%1$s açlıktan öldü
+%1$s ağlayan sarmaşıklardan düştü
+%1$s alev aldı
+%1$s blew up
+%1$s boğuldu
+%1$s bu dünyanın sınırlarını terk etti
+%1$s bükük sarmaşıklardan düştü
+%1$s burned to death
+%1$s büyü kullanılarak öldürüldü
+%1$s çok fazla ezildi
+%1$s daha fazla büyü kullanılarak öldüründü
+%1$s didn't want to live in the same world as %2$s
+%1$s died
+%1$s died because of %2$s
+%1$s died from dehydration
+%1$s died from dehydration whilst trying to escape %2$s
+%1$s discovered the floor was lava
+%1$s donarak öldü
+%1$s drowned
+%1$s drowned whilst trying to escape %2$s
+%1$s dünyadan aşağı düştü
+%1$s düşen bir blok tarafından ezildi
+%1$s düşen bir örs tarafından ezildi
+%1$s düşen bir sarkıt tarafından şişlendi
+%1$s düşürüldü
+%1$s duvarların arasına sıkıştı
+%1$s ejderha nefesinde kavruldu
+%1$s experienced kinetic energy
+%1$s experienced kinetic energy whilst trying to escape %2$s
+%1$s fell from a high place
+%1$s fell off a ladder
+%1$s fell off scaffolding
+%1$s fell off some twisting vines
+%1$s fell off some vines
+%1$s fell off some weeping vines
+%1$s fell out of the world
+%1$s fell too far and was finished by %2$s
+%1$s fell too far and was finished by %2$s using %3$s
+%1$s fell while climbing
+%1$s froze to death
+%1$s havai fişek ile havaya uçuruldu
+%1$s havaya uçtu
+%1$s hit the ground too hard
+%1$s hit the ground too hard whilst trying to escape %2$s
+%1$s iskeleden düştü
+%1$s kinetik enerjiye maruz kaldı
+%1$s lavda yüzmeye çalıştı
+%1$s left the confines of this world
+%1$s left the confines of this world whilst fighting %2$s
+%1$s merdivenden düştü
+%1$s öldü
+%1$s öldürüldü
+%1$s ölümüne iğnelendi
+%1$s ölümüne sokuldu
+%1$s oyuncusuna bir dikit saplandı
+%1$s sarmaşıktan düştü
+%1$s soldu
+%1$s starved to death
+%1$s starved to death whilst fighting %2$s
+%1$s suffocated in a wall
+%1$s suffocated in a wall whilst fighting %2$s
+%1$s susuzluktan öldü
+%1$s tatlı orman meyvesi çalısı tarafından dürtülerek öldürüldü
+%1$s tırmanırken düştü
+%1$s tried to swim in lava
+%1$s tried to swim in lava to escape %2$s
+%1$s walked into a cactus whilst trying to escape %2$s
+%1$s walked into fire whilst fighting %2$s
+%1$s walked into the danger zone due to %2$s
+%1$s was blown up by %2$s
+%1$s was blown up by %2$s using %3$s
+%1$s was burnt to a crisp whilst fighting %2$s
+%1$s was burnt to a crisp whilst fighting %2$s wielding %3$s
+%1$s was doomed to fall
+%1$s was doomed to fall by %2$s
+%1$s was doomed to fall by %2$s using %3$s
+%1$s was fireballed by %2$s
+%1$s was fireballed by %2$s using %3$s
+%1$s was frozen to death by %2$s
+%1$s was impaled by %2$s
+%1$s was impaled by %2$s with %3$s
+%1$s was impaled on a stalagmite
+%1$s was impaled on a stalagmite whilst fighting %2$s
+%1$s was killed
+%1$s was killed by %2$s
+%1$s was killed by %2$s using %3$s
+%1$s was killed by %2$s using magic
+%1$s was killed by %3$s trying to hurt %2$s
+%1$s was killed by even more magic
+%1$s was killed by magic
+%1$s was killed by magic whilst trying to escape %2$s
+%1$s was killed trying to hurt %2$s
+%1$s was killed whilst fighting %2$s
+%1$s was obliterated by a sonically-charged shriek
+%1$s was obliterated by a sonically-charged shriek whilst trying to escape %2$s
+%1$s was obliterated by a sonically-charged shriek whilst trying to escape %2$s wielding %3$s
+%1$s was poked to death by a sweet berry bush
+%1$s was poked to death by a sweet berry bush whilst trying to escape %2$s
+%1$s was pricked to death
+%1$s was pummeled by %2$s
+%1$s was pummeled by %2$s using %3$s
+%1$s was roasted in dragon's breath
+%1$s was roasted in dragon's breath by %2$s
+%1$s was shot by %2$s
+%1$s was shot by %2$s using %3$s
+%1$s was shot by a skull from %2$s
+%1$s was shot by a skull from %2$s using %3$s
+%1$s was skewered by a falling stalactite
+%1$s was skewered by a falling stalactite whilst fighting %2$s
+%1$s was slain by %2$s
+%1$s was slain by %2$s using %3$s
+%1$s was squashed by %2$s
+%1$s was squashed by a falling anvil
+%1$s was squashed by a falling anvil whilst fighting %2$s
+%1$s was squashed by a falling block
+%1$s was squashed by a falling block whilst fighting %2$s
+%1$s was squished too much
+%1$s was struck by lightning
+%1$s was struck by lightning whilst fighting %2$s
+%1$s was stung to death
+%1$s was stung to death by %2$s
+%1$s was stung to death by %2$s using %3$s
+%1$s went off with a bang
+%1$s went off with a bang due to a firework fired from %3$s by %2$s
+%1$s went off with a bang whilst fighting %2$s
+%1$s went up in flames
+%1$s withered away
+%1$s withered away whilst fighting %2$s
+%1$s yanarak öldü
+%1$s yere çok sert düşerek öldü
+%1$s yıldırım tarafından çarpıldı
+%1$s yüksek bir yerden düştü
+%1$s yüksek sesli bir çığlık tarafından yok edildi
+%1$s yüksekten düştü ve %2$s tarafından öldürüldü
+%1$s yüksekten düştü ve %3$s kullanılarak %2$s tarafından öldürüldü
+%1$s zeminin lav olduğunu keşfetti
+%1$s, %2$s ile aynı dünyada yaşamak istemedi
+%1$s, %2$s ile savaşırken açlıktan öldü
+%1$s, %2$s ile savaşırken ateşe yürüdü
+%1$s, %2$s ile savaşırken bir dikit tarafından şişlendi
+%1$s, %2$s ile savaşırken bu dünyanın sınırlarını terk etti
+%1$s, %2$s ile savaşırken cayır cayır yandı
+%1$s, %2$s ile savaşırken düşen bir blok tarafından ezildi
+%1$s, %2$s ile savaşırken düşen bir örs tarafından ezildi
+%1$s, %2$s ile savaşırken düşen bir sarkıt tarafından şişlendi
+%1$s, %2$s ile savaşırken duvarın içinde sıkıştı
+%1$s, %2$s ile savaşırken havai fişek ile havaya uçuruldu
+%1$s, %2$s ile savaşırken öldürüldü
+%1$s, %2$s ile savaşırken soldu
+%1$s, %2$s ile savaşırken yıldırım tarafından çarpıldı
+%1$s, %2$s oyuncusuna zarar vermeye çalışırken %3$s tarafından öldürüldü
+%1$s, %2$s oyuncusuna zarar vermeye çalışırken öldürüldü
+%1$s, %2$s tarafından %3$s içerisinden ateşlenen bir havai fişek ile havaya uçuruldu
+%1$s, %2$s tarafından %3$s ile parçalandı
+%1$s, %2$s tarafından %3$s ile şişlendi
+%1$s, %2$s tarafından %3$s kullanılarak bombalandı
+%1$s, %2$s tarafından %3$s kullanılarak düşürüldü
+%1$s, %2$s tarafından %3$s kullanılarak kafatasıyla vuruldu
+%1$s, %2$s tarafından %3$s kullanılarak katledildi
+%1$s, %2$s tarafından %3$s kullanılarak öldürüldü
+%1$s, %2$s tarafından %3$s kullanılarak ölümüne sokuldu
+%1$s, %2$s tarafından %3$s kullanılarak vuruldu
+%1$s, %2$s tarafından bombalandı
+%1$s, %2$s tarafından büyü kullanılarak öldürüldü
+%1$s, %2$s tarafından dondurularak öldürüldü
+%1$s, %2$s tarafından düşürüldü
+%1$s, %2$s tarafından ejderha nefesinde kavruldu
+%1$s, %2$s tarafından havaya uçuruldu
+%1$s, %2$s tarafından kafatasıyla vuruldu
+%1$s, %2$s tarafından katledildi
+%1$s, %2$s tarafından kovalanırken bir büyü ile öldürüldü
+%1$s, %2$s tarafından kovalanırken boğuldu
+%1$s, %2$s tarafından kovalanırken kinetik enerjiye maruz kaldı
+%1$s, %2$s tarafından kovalanırken lavda yüzmeye çalıştı
+%1$s, %2$s tarafından kovalanırken susuzluktan öldü
+%1$s, %2$s tarafından kovalanırken yere çok sert düşerek öldü
+%1$s, %2$s tarafından kovalanırken yüksek sesli bir çığlık tarafından yok edildi
+%1$s, %2$s tarafından öldürüldü
+%1$s, %2$s tarafından ölümüne sokuldu
+%1$s, %2$s tarafından parçalandı
+%1$s, %2$s tarafından sıkıştırılarak öldürüldü
+%1$s, %2$s tarafından şişlendi
+%1$s, %2$s tarafından vuruldu
+%1$s, %2$s yüzünden öldü
+%1$s, %2$s yüzünden tehlikeli bölgeye adım attı
+%1$s, %2$s'den kaçarken tatlı orman meyvesi çalısı tarafından dürtülerek öldürüldü
+%1$s, %2$s'den kaçmaya çalışırken bir kaktüse çarptı
+%1$s, %3$s kullanan %2$s ile savaşırken cayır cayır yandı
+%1$s, %3$s kullanan %2$s tarafından kovalanırken yüksek sesli bir çığlık tarafından yok edildi
+%1$s, %3$s kullanarak %2$s tarafından havaya uçuruldu
+%1$s was smashed by %2$s
+%1$s was smashed by %2$s with %3$s
+%1$s was speared by %2$s
+%1$s was speared by %2$s using %3$s
