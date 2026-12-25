@@ -12,17 +12,16 @@ Counts how many times each player dies in Minecraft and shows it on your stream.
 - **Ready in a few minutes:** It is one small `.exe`. Download it, open it, paste the address into OBS.
 - **Customizable:** Give players a display name and a color; change the font, title and background opacity.
 - **Nothing to install on the server:** No mods or plugins. It is used the same way on Realms, rented servers, LAN and single player.
-- **English and Turkish:** The app starts in Turkish. Switch to English with the box at the bottom right of the window.
+- **English and Turkish:** The app follows your Windows language on first start. Change it with the box at the bottom right of the window.
 
 ## Setup (a few minutes)
 
 1. Download `OlumSayaci.zip` from the [latest release](../../releases/latest) and extract it to a folder. (*Ölüm sayacı* is Turkish for *death counter*.)
 2. Open `OlumSayaci.exe`. If Windows shows a warning, choose **More info > Run anyway**. It appears because the file is not signed.
-3. Pick **English** at the bottom right of the window.
-4. Add a new **Browser** source in OBS or Streamlabs:
+3. Add a new **Browser** source in OBS or Streamlabs:
    - URL: `http://localhost:5252/`
    - Width: `420`, height: `500`
-5. In the **Appearance** tab, click **Test death effect**. If the counter reacts on stream, you are ready.
+4. In the **Appearance** tab, click **Test death effect**. If the counter reacts on stream, you are ready.
 
 When you close the window, the counter keeps running in the hidden icons (**^**) next to the clock. Click the skull icon for settings, right-click it to quit.
 

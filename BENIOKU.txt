@@ -9,6 +9,8 @@
 3. Simgeye tıkla, Oyuncular sekmesinden oyuncuları ekle.
    Görünüm sekmesindeki "Ölüm efektini dene" ile OBS'te göründüğünü kontrol et.
 
+Dil kutusu pencerenin sağ altındadır.
+
 BİLMEN GEREKENLER
 - Yayın yapan kişinin Minecraft'ı ile aynı bilgisayarda çalışmalı.
 - Ölümleri yayıncının sohbetindeki ölüm mesajlarından sayar. Yayıncı sunucuda

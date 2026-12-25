@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
 using System.IO.Compression;
 using System.Linq;
@@ -11,14 +12,14 @@ using System.Threading;
 using System.Web.Script.Serialization;
 
 [assembly: AssemblyTitle("Minecraft Ölüm Sayacı")]
-[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.2.0.0")]
 
 // veri.json olarak saklanan her şey.
 public class LogKonumu { public string bas = ""; public long konum; }
 public class Veri
 {
     public int port = 5252;
-    public string dil = "tr";                            // "tr" ya da "en"
+    public string dil = "";                              // "tr" ya da "en"; boşsa açılışta seçilir
     public string baslik = "ÖLÜMLER";
     public bool toplam = true;
     public int enFazla = 10;
@@ -176,6 +177,14 @@ public class Sayac
         if (File.Exists(Dosya))
             try { v = js.Deserialize<Veri>(File.ReadAllText(Dosya)) ?? new Veri(); }
             catch (Exception) { File.Copy(Dosya, Dosya + ".bozuk", true); }
+        if (v.dil == "")
+        {
+            // Dil seçeneğinden önceki sürümlerin dosyası Türkçe kalır, ilk kurulumda Windows'un dili belirler.
+            bool ilkKurulum = !File.Exists(Dosya);
+            v.dil = ilkKurulum && CultureInfo.CurrentUICulture.TwoLetterISOLanguageName != "tr" ? "en" : "tr";
+            if (ilkKurulum && v.dil == "en") v.baslik = "DEATHS";
+            kirli = true;
+        }
         Dil.Ingilizce = v.dil == "en";
         if (v.oyuncular.Count > 0)
         {
